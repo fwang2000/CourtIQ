@@ -181,3 +181,6 @@ sketch
 
 # JetBrains IDEs
 .idea/
+
+# Project design docs — keep local, not in the repo
+docs/
