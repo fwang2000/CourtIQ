@@ -1,7 +1,5 @@
-"""CourtIQ FastAPI entrypoint.
-
-M0 scaffold: app factory, CORS, and a /health liveness probe.
-The typed stat endpoints (§5 of the design doc) land in M1b.
+"""
+CourtIQ FastAPI entrypoint.
 """
 from __future__ import annotations
 
