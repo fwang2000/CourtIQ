@@ -21,14 +21,14 @@ class Settings(BaseSettings):
     app_name: str = "CourtIQ"
     environment: str = "development"
 
-    # SQLite cache (M1). File lives beside the code by default.
+    # SQLite cache. File lives beside the code by default.
     database_url: str = f"sqlite:///{SERVER_ROOT / 'courtiq.db'}"
 
-    # nba_api ingestion knobs (M1a/M1b). Conservative defaults; tune after the spike.
-    nba_api_request_delay_seconds: float = 0.6
+    # nba_api ingestion knobs. Conservative defaults; tune after the spike.
+    nba_api_request_delay_seconds: float = 1.0
     nba_api_max_retries: int = 3
 
-    # LLM provider (M2). Loaded from env; never commit the key.
+    # LLM provider. Loaded from env; never commit the key.
     llm_api_key: str | None = None
     llm_model: str | None = None
 
